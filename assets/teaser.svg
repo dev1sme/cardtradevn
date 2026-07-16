@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="75%">
+      <stop offset="0%" stop-color="#161F3D"/>
+      <stop offset="55%" stop-color="#0E1428"/>
+      <stop offset="100%" stop-color="#080B18"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5C451"/>
+      <stop offset="100%" stop-color="#4FD1E0"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4FD1E0" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#4FD1E0" stop-opacity="0.85"/>
+    </linearGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#FFFFFF" opacity="0.05"/>
+    </pattern>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowStrong" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="16" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="arrow" markerWidth="16" markerHeight="16" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#4FD1E0"/>
+    </marker>
+  </defs>
+
+  <!-- background -->
+  <rect width="1080" height="1350" fill="url(#bg)"/>
+  <rect width="1080" height="1350" fill="url(#dots)"/>
+
+  <!-- top kicker pill -->
+  <g>
+    <rect x="405" y="92" width="270" height="52" rx="26" fill="none" stroke="url(#accent)" stroke-width="1.5" opacity="0.9"/>
+    <text x="540" y="126" text-anchor="middle" fill="#F5C451" font-size="22" font-weight="700" letter-spacing="4">SẮP RA MẮT</text>
+  </g>
+  <text x="540" y="205" text-anchor="middle" fill="#8A93A8" font-size="26" letter-spacing="1">Sàn giao dịch thẻ bài P2P cho cộng đồng Việt Nam</text>
+
+  <!-- flow lines (converging inward) -->
+  <g stroke="url(#flow)" stroke-width="2.6" stroke-dasharray="7 7" fill="none" marker-end="url(#arrow)" opacity="0.9">
+    <line x1="540" y1="445" x2="540" y2="512"/>
+    <line x1="726" y1="553" x2="672" y2="586"/>
+    <line x1="726" y1="767" x2="672" y2="734"/>
+    <line x1="540" y1="875" x2="540" y2="808"/>
+    <line x1="354" y1="767" x2="408" y2="734"/>
+    <line x1="354" y1="553" x2="408" y2="586"/>
+  </g>
+
+  <!-- source tiles -->
+  <!-- helper style: tile rect + icon + label -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- TOP: Rao bán (storefront) -->
+    <g transform="translate(540,360)">
+      <rect x="-75" y="-75" width="150" height="150" rx="26" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.4"/>
+      <g transform="translate(0,-15)" stroke="#E7ECF5" stroke-width="3" fill="none">
+        <rect x="-22" y="-16" width="44" height="10" rx="2"/>
+        <rect x="-18" y="-6" width="36" height="26" rx="2"/>
+        <rect x="-5" y="4" width="10" height="16"/>
+      </g>
+      <text x="0" y="52" text-anchor="middle" fill="#C7CEDC" font-size="20" font-weight="600">Rao bán</text>
+    </g>
+
+    <!-- UPPER-RIGHT: Check giá (chart) -->
+    <g transform="translate(800,510)">
+      <rect x="-75" y="-75" width="150" height="150" rx="26" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.4"/>
+      <g transform="translate(0,-15)" stroke="#E7ECF5" stroke-width="3" fill="none">
+        <polyline points="-22,14 -22,-18"/>
+        <polyline points="-22,16 20,16"/>
+        <polyline points="-18,10 -6,-4 4,4 18,-16" stroke="#4FD1E0"/>
+      </g>
+      <text x="0" y="52" text-anchor="middle" fill="#C7CEDC" font-size="20" font-weight="600">Check giá</text>
+    </g>
+
+    <!-- LOWER-RIGHT: Feedback (star) -->
+    <g transform="translate(800,810)">
+      <rect x="-75" y="-75" width="150" height="150" rx="26" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.4"/>
+      <g transform="translate(0,-12)">
+        <path d="M0,-22 L5.3,-7.3 L20.9,-6.8 L8.6,2.8 L12.9,17.8 L0,9 L-12.9,17.8 L-8.6,2.8 L-20.9,-6.8 L-5.3,-7.3 Z"
+              fill="none" stroke="#F5C451" stroke-width="3"/>
+      </g>
+      <text x="0" y="52" text-anchor="middle" fill="#C7CEDC" font-size="20" font-weight="600">Feedback</text>
+    </g>
+
+    <!-- BOTTOM: Giao dịch (exchange) -->
+    <g transform="translate(540,960)">
+      <rect x="-75" y="-75" width="150" height="150" rx="26" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.4"/>
+      <g transform="translate(0,-15)" stroke="#E7ECF5" stroke-width="3" fill="none">
+        <polyline points="-18,-7 15,-7"/>
+        <polyline points="8,-14 17,-7 8,0"/>
+        <polyline points="18,9 -15,9" stroke="#4FD1E0"/>
+        <polyline points="-8,2 -17,9 -8,16" stroke="#4FD1E0"/>
+      </g>
+      <text x="0" y="52" text-anchor="middle" fill="#C7CEDC" font-size="20" font-weight="600">Giao dịch</text>
+    </g>
+
+    <!-- LOWER-LEFT: Định giá QT (globe) -->
+    <g transform="translate(280,810)">
+      <rect x="-75" y="-75" width="150" height="150" rx="26" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.4"/>
+      <g transform="translate(0,-13)" stroke="#E7ECF5" stroke-width="2.6" fill="none">
+        <circle cx="0" cy="0" r="20"/>
+        <ellipse cx="0" cy="0" rx="8" ry="20"/>
+        <line x1="-20" y1="0" x2="20" y2="0"/>
+        <line x1="-16" y1="-9" x2="16" y2="-9"/>
+        <line x1="-16" y1="9" x2="16" y2="9"/>
+      </g>
+      <text x="0" y="52" text-anchor="middle" fill="#C7CEDC" font-size="20" font-weight="600">Định giá QT</text>
+    </g>
+
+    <!-- UPPER-LEFT: Cộng đồng (people) -->
+    <g transform="translate(280,510)">
+      <rect x="-75" y="-75" width="150" height="150" rx="26" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.4"/>
+      <g transform="translate(0,-13)" stroke="#E7ECF5" stroke-width="2.8" fill="none">
+        <circle cx="8" cy="-8" r="7"/>
+        <path d="M -4,18 Q 8,2 22,14"/>
+        <circle cx="-9" cy="-5" r="8"/>
+        <path d="M -24,20 Q -9,0 6,16"/>
+      </g>
+      <text x="0" y="52" text-anchor="middle" fill="#C7CEDC" font-size="20" font-weight="600">Cộng đồng</text>
+    </g>
+
+  </g>
+
+  <!-- center mystery app icon -->
+  <g filter="url(#glowStrong)">
+    <rect x="430" y="550" width="220" height="220" rx="52" fill="#0C1226" stroke="url(#accent)" stroke-width="4"/>
+  </g>
+  <rect x="430" y="550" width="220" height="220" rx="52" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+  <text x="540" y="700" text-anchor="middle" fill="#F5C451" font-size="150" font-weight="800" filter="url(#glow)">?</text>
+
+  <!-- bottom text -->
+  <text x="540" y="1215" text-anchor="middle" fill="#FFFFFF" font-size="52" font-weight="800">Gom tất cả về một nơi.</text>
+  <text x="540" y="1262" text-anchor="middle" fill="#8A93A8" font-size="25" letter-spacing="0.5">Mua bán · Định giá · Uy tín — cho cộng đồng Pokémon, Yu-Gi-Oh! Việt Nam</text>
+</svg>
