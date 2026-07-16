@@ -2,6 +2,10 @@
 
 > *Nơi mua bán, trao đổi và định giá thẻ bài (Pokemon, Yu-Gi-Oh!, ...) minh bạch và an toàn nhất Việt Nam.*
 
+<p align="center">
+  <img src="./assets/teaser.png" alt="CardTrade VN — Gom tất cả về một nơi" width="480">
+</p>
+
 ---
 
 ## 1. Ý tưởng cốt lõi
